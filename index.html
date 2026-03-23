@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI College Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1 class="title">🎓 AI College Chatbot</h1>
+
+    <div class="chat-box" id="chat-box"></div>
+
+    <div class="input-area">
+        <select id="user-input">
+            <option value="" disabled selected>Select a question...</option>
+
+            <!-- Greetings -->
+            <optgroup label="Greetings">
+                
+                <option value="hi">hi</option>
+            </optgroup>
+
+            <!-- General Info -->
+            <optgroup label="General Info">
+                <option value="What is the name of the college?">What is the name of the college?</option>
+                <option value="About college">About college</option>
+                <option value="Who is the principal?">Who is the principal?</option>
+                <option value="College address">College address</option>
+                <option value="What are the college timings?">What are the college timings?</option>
+            </optgroup>
+
+            <!-- Departments & Teachers -->
+            <optgroup label="Departments & Teachers">
+                <option value="Tell me about the departments">Tell me about the departments</option>
+                <option value="Mechanical branch teachers">Mechanical branch teachers</option>
+                <option value="Metallurgy branch teachers">Metallurgy branch teachers</option>
+                <option value="Electrical branch teachers">Electrical branch teachers</option>
+                <option value="civil branch teachers">civil branch teachers</option>
+                <option value="computer science teacher">computer science teacher</option>
+                <option value="who are the teachers for physics ,chemistry and maths">who are the teachers for physics ,chemistry and maths</option>
+            </optgroup>
+
+            <!-- Admissions & Fees -->
+            <optgroup label="Admissions & Fees">
+                <option value="Admission process">Admission process</option>
+                <option value="What is the fee structure?">What is the fee structure?</option>
+                <option value="Documents required for admission">Documents required for admission</option>
+                <option value="Registration process for 1st semester/lateral entry">Registration process for 1st semester/lateral entry</option>
+            </optgroup>
+
+            <!-- Placements & Facilities -->
+            <optgroup label="Placements & Facilities">
+                <option value="Placement details">Placement details</option>
+                <option value="What facilities are available?">What facilities are available?</option>
+            </optgroup>
+
+            <!-- Goodbye -->
+            <optgroup label="Farewell">
+                <option value="thank you">thank you</option>
+            </optgroup>
+        </select>
+        <button onclick="sendMessage()" disabled>Send</button>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+<script>
+    const selectInput = document.getElementById("user-input");
+    const sendBtn = document.querySelector("button");
+
+    window.onload = () => {
+        addMessage(
+            "Hello! 👋 Please select a question from the menu to get college information.",
+            "bot"
+        );
+    };
+
+    selectInput.addEventListener("change", () => {
+        sendBtn.disabled = selectInput.value === "";
+    });
+
+    function sendMessage() {
+        let msg = selectInput.value;
+        if (!msg) return;
+
+        addMessage(msg, "user");
+
+        fetch("/get", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({msg: msg})
+        })
+        .then(res => res.json())
+        .then(data => addMessage(data.reply, "bot"));
+
+        selectInput.selectedIndex = 0;
+        sendBtn.disabled = true;
+    }
+
+    function addMessage(text, sender) {
+        let chatBox = document.getElementById("chat-box");
+        let message = document.createElement("div");
+        message.classList.add("message", sender);
+        message.innerText = text;
+        chatBox.appendChild(message);
+        chatBox.scrollTop = chatBox.scrollHeight;
+    }
+</script>
+</body>
+</html>

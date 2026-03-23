@@ -1,2 +1,16 @@
-# Chatbot_AI
-The College Enquiry Chatbot is an intelligent virtual assistant that provides instant responses to queries about admissions, courses, fees, and campus facilities. It enhances user experience, reduces administrative workload, and offers 24/7 support with a scalable and customizable system for educational institutions.
+# AI College Chatbot – Flask + ML
+
+This project is a machine-learning-powered chatbot designed to answer college-related queries with an attractive 3D UI.
+
+## Features
+- ML model using TensorFlow
+- Natural Language Processing (NLP)
+- Flask backend API
+- 3D styled, neon-themed UI
+- Intent-based response system
+
+## Run Project
+```bash
+pip install -r requirements.txt
+python model/train_model.py
+python app.py

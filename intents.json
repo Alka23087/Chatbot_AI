@@ -1,0 +1,223 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+  "hi",
+  "hello",
+  "hey",
+  "good morning",
+  "hii"],
+      
+    "responses": [
+        "Hello! How can I assist you regarding the college?"
+        
+      ]
+    },
+
+    {
+      "tag": "college_name",
+      "patterns": [
+        "What is the name of the college?"
+        
+      ],
+      "responses": [
+        "The name of the college is **Government Polytechnic Dhanbad**."
+      ]
+    },
+
+    {
+      "tag": "about college",
+      "patterns": [
+        "About college", "college name",
+  "tell me college name",
+  "which college is this"
+       
+      ],
+      "responses": [
+        "Government Polytechnic Dhanbad, a premier technical institute in Jharkhand, was established in the year 1958 with the vision of imparting quality technical education to meet the growing industrial needs of the country. Initially, the institute started with three core engineering departments: Civil Engineering, Mechanical Engineering, and Electrical Engineering, each with an intake capacity of 60 students. Over the years, the institution expanded its academic horizon by introducing a Diploma in Metallurgical Engineering in 1974 with an initial intake of 15, which was later increased to 25 and subsequently to 20 in the years 2006 and 2010 respectively. In response to the evolving landscape of the digital era, a Diploma in Computer Science Engineering was introduced in 2006 with an intake of 60 students. All the diploma programs offered by the institution are approved by AICTE, reflecting its commitment to maintaining quality education standards. Government Polytechnic Dhanbad continues to contribute significantly to the technical workforce of the region and beyond."
+      ]
+    },
+
+    {
+      "tag": "principal",
+      "patterns": [
+        "Who is the principal?"
+      
+      ],
+      "responses": [
+        "The principal of the college is **Mr. Rajesh Kumar** , contact: 9431984980."
+      ]
+    },
+
+    {
+      "tag": "teacher_contact",
+      "patterns": [
+        "computer science teacher"
+        
+      ],
+      "responses": [
+        "Here are the (CSE) teacher contact numbers:\n1) Mrs. Vishaka , Qualification : M.TECH(CSE), Email : ervishakha17@gmail.com, contact no: 8709609301\n2) Mr. Kalyan Paul  Qualification : MTech (CSE),  Email : kalyan_gn@yahoo.co.in , Contac No : 9386596968, 7903576283\n3) Mrs. Ishrat Parveen  Qualification : BE (CSE), Email : ishrat.parveen7725@gmail.com , contact no: 7717778070\n4) Md Afzal Ahmad  Qualification : M.TECH, Email : md.afzal8336@gmail.com, Contact No : 8674935577\n5) Mr. Sikander Kumar  , Qualification : B.TECH(CSE), Email : sikanderbit2016@gmail.com, Contact No : 9507153023"
+      ]
+    },
+
+    {
+      "tag": "departments",
+      "patterns": [
+        "Tell me about the departments"
+       
+      ],
+      "responses": [
+        "The college offers 5 departments including:\n   1) Computer Science Engineering\n   2) Electrical Engineering\n   3) Mechanical Engineering\n   4) Civil Engineering\n   5) Metallurgy Engineering"
+      ]
+    },
+
+    {
+      "tag": "admissions",
+      "patterns": [
+        "Admission process"
+       
+      ],
+      "responses": [
+        "Admission is taken on the basis of entrance examination taken by JCECEB Jharkhand Combined Entrance Competitive Examination Board. The required information for admission is advertised by Deptt. Science and Technology, Govt. of Jharkhand in prominent news papers and websites. Admission forms are made available on payment through identified Bank and Post Offices. Applicant are required to appear for a written test of three hours duration in subjects Physics, Chemistry, Mathematics, English and G.K. of Matriculation level, on a specified Date, Time and Venue. Successful Candidates are subsequently called for counseling to allot the College and Branch of study based on performance in the Entrance test and Candidates preferences."
+      ]
+    },
+
+    {
+      "tag": "fees",
+      "patterns": [
+        "What is the fee structure?"
+       
+      ],
+      "responses": [
+        "The above-mentioned fee amount must be deposited into the account number 10900475003 of the Principal, Government Polytechnic, Dhanbad, SBI Hirapur Branch. Admission will be granted only after submitting the original copy of the payment receipt. Here is the fee structure:\n\n1. General / OBC:\n   - Tuition Fee: 2400\n   - Enrollment Fee: 5\n   - Additional Fee: 200\n   - Total: 2605\n\n2. SC / ST:\n   - Tuition Fee: 600\n   - Enrollment Fee: 5\n   - Additional Fee: 200\n   - Total: 805\n\n3. TFW / Girls:\n   - Tuition Fee: 0\n   - Enrollment Fee: 5\n   - Additional Fee: 200\n   - Total: 205."
+      ]
+    },
+
+    {
+      "tag": "placements",
+      "patterns": [
+        "Placement details"
+      
+      ],
+      "responses": [
+        "Training & Placement Officer: Mr. MUJAHIDUL ISLAM ( Proffesor ). The college has a dedicated Training & Placement Cell is an integral part of the institute. The institute has provided complete infrastructure for effective functioning of the cell. Training activities are organized throughout the year in an effort towards preparing the prospective students for the campus selection programmes. The cell keeps on inviting various industries and reputed firms for campus recruitment. Companies for \n1) Electrical engg:- MANN HUMMEL FILTERLTD. , RASHMI METALLIC LTD. , CMR GREEN TECHNOLOGIES. \n2) Mechanical engg:- HINDALCO, USHA MARTIN, JINDAL SAW LIMITED, ULTRATECH CEMENT LTD. , RASHMI METALLIC LTD. \n3) Metallurgy engg:- JSW Bellary, USHA MARTIN, JINDAL SAW LTD. , CMR GREEN TECHNOLOGIES, RASHMI METALLIC LTD.  visit the campus. The average package is around 4-5 LPA."
+      ]
+    },
+
+    {
+      "tag": "facilities",
+      "patterns": [
+        "What facilities are available?"
+      ],
+      "responses": [
+        "The Government Polytechnic Dhanbad has a well-established Library for students and the teaching staff. The college is having spacious central workshops.The college provides:\n   1) Well-equipped labs\n   2) Library facilities\n   3) Wi-Fi campus\n   4) Hostel for boys and girls\n   5) Workshop facilities\n   6) Sports facilities"
+      ]
+    },
+
+    {
+      "tag": "location",
+      "patterns": [
+        "College address"
+      ],
+      "responses": [
+        "The college is located on  Government Polytechnic Road, Jharudih, Dhanbad, Bishunpur, Jharkhand, with the pincode **828130**."
+      ]
+    },
+
+    {
+      "tag": "timings",
+      "patterns": [
+        "What are the college timings?"
+      ],
+      "responses": [
+        "The college operates from **10:00 AM to 5:30 PM**, Monday to Saturday."
+      ]
+    },
+    {
+      "tag": "mechanical branch ",
+      "patterns":[
+        "Mechanical branch teachers "
+
+      ],
+      "responses":[
+        "Here are the mechanical teachers list :\n1) Er. Mujahidul Islam, Qualification : BSc (Engg), Email : mujahidulislam524@gmail.com, Contact No : 9430182068\n2) Mr. Mukesh Kumar Rajan , Qualification : Bsc(Engg), Email : rajanmukesh1980@gmail.com, Contact No : 6200250593  \n3) Mr. Pankaj Kumar Srivastava, Qualification : B.Tech - MBA, Email: srivastava4366@gmail.com, Contact No : 9934111694  \n4) Mr. Dilip Kumar Mahato, Qualification : B.Tech, Email Id : dilip0405@gmail.com, Contact No : 9693464327 \n5) Md Meraj Uddin AnsarI, Qualification : M. Tech, Email : meraj7604@gmail.com, Contact No : 9693605416"
+      ]
+    },
+
+    {
+      "tag":"Metallurgy Branch",
+      "patterns":[
+        "Metallurgy branch teachers "
+      ],
+      "responses":[
+        "Here is the list of metallurgy branch teachers :\n1) Mr. Markush Bakhla, Qualification : M.Tech (Materials Science) ,(Metallurgical Engineering),Email : max.bakhla7@gmail.com, Contact No: 8789787830\n2) Mr. Kumar Rahul, Qualification :B.Tech, Email : rahul291192@gmail.com, Contact No : 7004215102 \n3) Mr. Ankit Kumar Sinha, Qualification : B.Tech, Email: sinha.92ankit@gmail.com, Contact No : 7992413956."
+      ]
+    },
+
+    {
+      "tag":"Electrical branch ",
+      "patterns":[
+        "Electrical branch teachers "
+      ],
+      "responses":[
+        "Here is the list of electrical branch teachers  : \n1) Mrs. Neha Niharika, Qualification : B.Tech, Email : niharikaneha92@gmail.com \n2) Md Tausif Ajmal, Qualification : Ph.D. , Email : gpdhanbadelectrical@gmail.com, Contact No: 9798112058"
+
+      ]
+    },
+
+    {
+      "tag":"Civil branch",
+      "patterns":[
+        "civil branch teachers "
+      
+  
+      ] ,  
+      "responses":[
+        "Here is the list of civil branch : \n1) Mr. Kapildeo Prasad Yadav, Qualification : MTech(IIT/KGP) M.E (STRUCT) , Email : Kdpy1963@gmail.com, Contact No : 9470360398\n2) Mr. Rajesh Kumar Toppo, Qualification : Bsc (Civ. Eng.), Email : rajeshkumartoppo321@gmail.com, Contact No : 6207635385 / 9431100439 \n3) Mr. Prince Keshri, Qualification : BTech, Email : prince.keshri18@yahoo.com, Contact No : 7004036371 \n4) Mr. Rajkamal Sharma, Qualification : B. Tech, Email : sharmarajkamal63@gmail.com, Contact No : 7004855321"
+
+ 
+     ]  
+    },
+    {
+      "tag":"basic subjects",
+      "patterns": [
+        "who are the teachers for physics ,chemistry and maths "
+        
+      ],
+      "responses":[
+        "Here are the teachers and their respective subjects   \n1) Dr. Sadaf Jamal  for Communication skill  \n2) Dr.Subodh Kumar Singh for Physics Contact No : 7903451656   \n3) Mr. Pallab Mukherjee  for chemistry  Contact No : 8603401558   \n4) Mr. Ram Govind Sen for Maths Contact No : 8271754975  \n5) Dr. Seema Kumari   for maths  Contact no : 8789934048"
+      ]
+      
+    },
+    {
+      "tag":"required_documents",
+      "patterns": [
+        "Documents required for admission"
+      ],
+      "responses":[
+        "Here is a clear list of the **documents you usually need when going for admission in a Government polytechnic college in Jharkhand (after Jharkhand Polytechnic Entrance Competitive Examination , PECE and counselling) Main Documents (Original + Photocopies) \n1) Seat Allotment Letter from JCECEB (after counselling) \n2) PECE Admit Card & Rank Card (Entrance card and rank) \n3) Class 10th (Matric) Mark Sheet & Passing Certificate \n4) Class 10th Admit Card (for verification) \n5) Domicile / Residential Certificate (Jharkhand state) \n6) Caste Certificate ( for SC/ST/OBC/BC) \n7) Income Certificate (especially. for EWS/TFW) \n8) Transfer Certificate (TC) from the school last attended \n9) Migration Certificate \n10) Character Certificate (from school) \n11) Passport-size Photographs \n12) Aadhaar Card / ID proof (for identity) \n13) Anti-Ragging Affidavit (filled by student & parents)  \n14) Medical Fitness Certificate from a registered doctor \n15) PwD Certificate (if applicable) \n16) EWS Certificate (if applying under Economically Weaker Section quota) \n17) Gap Certificate (if there is a gap after 10th/12th) "
+      ]
+    },
+    {
+      "tag":"registration_process",
+      "patterns":[
+        "Registration process for 1st semester/lateral entry"
+      ],
+      "responses":[
+        "Here is a clear **step-by-step guide to the 1st semester / lateral entry registration process for JUT Diploma \n1) Visit the official Gyanjyoti portal:https://jutgyanjyoti.jharkhand.gov.in ,  this is the official JUT portal for online registration/semester form fill-up. \n2) Sign Up / Log In Use your registration number, mobile number / email, and password (if new, create an account). Select your course (Diploma) and semester (1st semester for regular, 3rd for lateral entry, etc.). \n3) Fill in the Details Personal details (name, DOB, parents name) Academic details (qualifying exam, diploma details for lateral entry) Upload any required documents like photo, ID proofs (if asked). \n4) Pay the Registration / Semester Fees Complete online payment (net banking / debit card / UPI etc.). Keep the payment receipt / transaction ID.  \n5) Submit the Form After payment and form submission, download the confirmation/receipt. Print a copy for college/department submission.  \n6) College Approval Your college verifies/approves the form on the portal. Once approved, you are officially registered for that semester with JUT.  \n7) Document Submission at College Submit printed registration receipt and any original documents (admission letter, qualifying certificates, identity proofs) to your college academic office."
+
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "thank you"
+      ],
+      "responses": [
+        "Welcome! Feel free to ask anytime and take care."
+      ]
+    }
+
+  ]
+}
